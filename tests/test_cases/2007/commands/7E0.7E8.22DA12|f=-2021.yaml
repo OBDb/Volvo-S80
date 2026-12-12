@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22DA12|f=-2021
+test_cases:
+- expected_values:
+    S80_STARTER_RELAY_1: 0
+  response: 7E80462DA1200

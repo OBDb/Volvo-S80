@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22D99C|f=-2021
+test_cases:
+- expected_values:
+    S80_FUEL_T: 53.1
+  response: 7E80562D99C0CBD

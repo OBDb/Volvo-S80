@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22F40F|f=-2021
+test_cases:
+- expected_values:
+    S80_M3_IAT_BUTTERFLY: 40
+  response: 7E80462F40F50

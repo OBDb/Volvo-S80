@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22D943|f=-2021
+test_cases:
+- expected_values:
+    S80_BRAKE_SWITCH: 0
+  response: 7E80462D94300

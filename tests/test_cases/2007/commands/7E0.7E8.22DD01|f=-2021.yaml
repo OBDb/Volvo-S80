@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22DD01|f=-2021
+test_cases:
+- expected_values:
+    S80_MILEAGE_ODO: 2088
+  response: 7E80762DD0100082866

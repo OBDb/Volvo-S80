@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22D9E4|f=-2021
+test_cases:
+- expected_values:
+    S80_BOOST_P_DES: 102.1
+  response: 7E80562D9E403FD

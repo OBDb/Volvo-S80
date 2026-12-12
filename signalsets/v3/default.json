@@ -16,63 +16,63 @@
   "signals": [
     {"id": "S80_GRILL_SHUTTER_OPEN", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Grill shutter open"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D900"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D900"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_AC_P", "path": "Engine", "fmt": { "len": 16, "max": 13107, "div": 5, "unit": "kilopascal" }, "name": "Air conditioning pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D909"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D909"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_AC_RELAY", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Air conditioning relay"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D916"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D916"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_AIR_FLOW_CYCLE_MG_S", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "scalar" }, "name": "Air flow/cycle, mg/s"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D91C"}, "freq": 5, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D91C"}, "freq": 5, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_M3_IAT_MAF", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "celsius" }, "name": "M3 IAT, MAF"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D91F"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D91F"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_AIR_MASS_DES", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "unknown" }, "name": "Air mass, desired"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D924"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D924"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_ALTERNATOR_AMPS", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "amps" }, "name": "Alternator, amps"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D941"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D941"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_BOOST_P", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "kilopascal" }, "name": "Boost pressure", "suggestedMetric": "absoluteBoostPressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D943"}, "freq": 0.25, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D943"}, "freq": 0.25, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_BRAKE_SWITCH", "path": "Control", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "scalar" }, "name": "Brake switch"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D94F"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D94F"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_SYSTEM_RELAY", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "System relay"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D950"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D950"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_STARTER_RELAY", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Starter relay"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D953"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D953"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_BAT_RELAY", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Battery relay"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D95B"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D95B"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_CLT_PMP_RELAY", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Coolant pump relay"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D96C"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D96C"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_M3_EGR_DC", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "percent" }, "name": "M3 EGR DC"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D96D"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D96D"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_EGR_VLV_CMD_POS_II", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "percent" }, "name": "Exhaust gas recirculation valve, commanded position II"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D99C"}, "freq": 5, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D99C"}, "freq": 5, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_FUEL_T", "path": "Fuel", "fmt": { "len": 16, "max": 3003, "min": -3549, "div": 10, "add": -273, "sign": true, "unit": "celsius" }, "name": "Fuel temperature"}
   ]},
@@ -80,60 +80,60 @@
   "signals": [
     {"id": "S80_GLOW_PLUGS", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 655, "div": 100, "unit": "percent" }, "name": "Glow plugs"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D9A1"}, "freq": 5, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D9A1"}, "freq": 5, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_ATF_T_VAR_3", "path": "Transmission", "fmt": { "len": 8, "max": 195, "min": -60, "add": -60, "unit": "celsius" }, "name": "Transmission fluid temperature, variant 3"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D9AB"}, "freq": 5, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D9AB"}, "freq": 5, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_TMAP_IAT", "path": "Engine", "fmt": { "len": 16, "max": 3003, "min": -3549, "div": 10, "add": -273.14, "sign": true, "unit": "celsius" }, "name": "Intake air temperature, manifold sensor"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D9B8"}, "freq": 5, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D9B8"}, "freq": 5, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_CTRL_MODULE_T", "path": "Engine", "fmt": { "len": 8, "max": 119, "min": -40, "mul": 5, "div": 8, "add": -40, "unit": "celsius" }, "name": "Control module temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D9DC"}, "freq": 5, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D9DC"}, "freq": 5, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_EOT", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273.14, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D9E4"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D9E4"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_BOOST_P_DES", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "kilopascal" }, "name": "Boost pressure, desired value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D9EE"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D9EE"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_FUEL_P_REGULATOR_VLV", "path": "Fuel", "fmt": { "len": 16, "max": 65535, "unit": "milliamps" }, "name": "Fuel pressure regulator valve current"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D9F2"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D9F2"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_DPF_SOOT",    "path": "Engine", "fmt": {           "len": 16, "max": 655,  "div": 100,   "unit": "unknown" }, "name": "Diesel particulate filter soot"},
     {"id": "S80_M3_DPF_SOOT", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 6.55, "div": 10000, "unit": "gravity" }, "name": "M3 DPF soot"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D9F3"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D9F3"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_M3_DIFF_PRESS", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "M3 diff.press."}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D9F9"}, "freq": 5, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D9F9"}, "freq": 5, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_DPF_T", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273.14, "unit": "celsius" }, "name": "Diesel particulate filter temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D9FF"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D9FF"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_FUEL_P_NOMINAL", "path": "Fuel", "fmt": { "len": 16, "max": 6553500, "mul": 100, "unit": "unknown" }, "name": "Fuel pressure nominal value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "DA03"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "DA03"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_MIS_CATALYTIC_DAMAGE", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire catalytic damage total - petrol"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "DA04"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "DA04"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_MIS_EMISSION_RELATED", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire emission related total - petrol"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "DA12"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "DA12"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_STARTER_RELAY_1", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Starter relay 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "DA40"}, "freq": 0.25, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "DA40"}, "freq": 0.25, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_GEAR_POS", "path": "Transmission", "fmt": { "len": 8, "max": 127, "min": -128, "sign": true, "unit": "scalar" }, "name": "Gear, AT position"}
   ]},
@@ -200,7 +200,7 @@
   "signals": [
     {"id": "S80_FUEL_FLT_HEATER", "path": "Fuel", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Fuel filter heater"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "DD01"}, "freq": 30, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "DD01"}, "freq": 30, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_MILEAGE_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
@@ -236,7 +236,7 @@
   "signals": [
     {"id": "S80_FUEL_PMP_LOW_P_SIDE", "path": "Fuel", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "percent" }, "name": "Fuel pump low pressure side duty cycle"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F404"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F404"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_CALC_LOAD", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Calculated load", "suggestedMetric": "engineLoad"}
   ]},
@@ -244,19 +244,19 @@
   "signals": [
     {"id": "S80_IGN_ANG_BTDC", "path": "Engine", "fmt": { "len": 8, "max": 63.5, "min": -64, "div": 2, "add": -64, "unit": "scalar" }, "name": "Ignition angle before top dead center"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F40F"}, "freq": 5, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F40F"}, "freq": 5, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_M3_IAT_BUTTERFLY", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "M3 IAT, butterfly"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F411"}, "freq": 0.25, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F411"}, "freq": 0.25, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_THROTTLE_ABS_POS", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Throttle absolute position", "suggestedMetric": "throttlePosition"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F41F"}, "freq": 30, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F41F"}, "freq": 30, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_TIME_SINCE_ENG_START", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "seconds" }, "name": "Time since engine start"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F423"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F423"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_FUEL_P", "path": "Fuel", "fmt": { "len": 16, "max": 6553500, "mul": 100, "unit": "unknown" }, "name": "Fuel pressure"}
   ]},
@@ -268,11 +268,11 @@
   "signals": [
     {"id": "S80_LOAD", "path": "Engine", "fmt": { "len": 16, "max": 25700, "mul": 20, "div": 51, "unit": "percent" }, "name": "Load"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F449"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F449"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_M3_APP_ECM", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Accelerator pedal position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F44A"}, "freq": 1, "filter": { "to": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F44A"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "from": 2008 },
   "signals": [
     {"id": "S80_M3_APP_CAN", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "M3 APP, CAN"}
   ]},

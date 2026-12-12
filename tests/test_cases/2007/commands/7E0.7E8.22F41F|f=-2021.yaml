@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22F41F|f=-2021
+test_cases:
+- expected_values:
+    S80_TIME_SINCE_ENG_START: 65535
+  response: 7E80562F41FFFFF

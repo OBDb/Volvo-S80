@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22D9B8|f=-2021
+test_cases:
+- expected_values:
+    S80_CTRL_MODULE_T: -40
+  response: 7E80562D9B80000

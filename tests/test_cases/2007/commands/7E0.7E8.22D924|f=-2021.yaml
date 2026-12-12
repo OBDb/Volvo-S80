@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22D924|f=-2021
+test_cases:
+- expected_values:
+    S80_ALTERNATOR_AMPS: 0
+  response: 7E80562D9240000
