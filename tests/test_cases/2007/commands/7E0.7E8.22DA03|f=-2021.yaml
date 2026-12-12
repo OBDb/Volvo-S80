@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22DA03|f=-2021
+test_cases:
+- expected_values:
+    S80_MIS_CATALYTIC_DAMAGE: 43
+  response: 7E80562DA03002B

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22D9A1|f=-2021
+test_cases:
+- expected_values:
+    S80_ATF_T_VAR_3: -54
+  response: 7E80562D9A1066F

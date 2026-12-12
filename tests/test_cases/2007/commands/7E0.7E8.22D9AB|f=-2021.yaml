@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22D9AB|f=-2021
+test_cases:
+- expected_values:
+    S80_TMAP_IAT: 40.26
+  response: 7E80562D9AB0C3E

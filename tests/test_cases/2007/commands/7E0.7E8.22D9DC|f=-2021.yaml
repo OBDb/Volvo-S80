@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22D9DC|f=-2021
+test_cases:
+- expected_values:
+    S80_EOT: 101.26
+  response: 7E80562D9DC0EA0

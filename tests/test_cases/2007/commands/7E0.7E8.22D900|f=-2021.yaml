@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22D900|f=-2021
+test_cases:
+- expected_values:
+    S80_AC_P: 1181.8
+  response: 7E80562D9001715

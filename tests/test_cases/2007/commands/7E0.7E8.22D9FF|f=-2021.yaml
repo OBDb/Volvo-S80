@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22D9FF|f=-2021
+test_cases:
+- expected_values:
+    S80_FUEL_P_NOMINAL: 325000
+  response: 7E80562D9FF0CB2

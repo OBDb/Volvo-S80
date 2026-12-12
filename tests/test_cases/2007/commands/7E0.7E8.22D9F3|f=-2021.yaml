@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22D9F3|f=-2021
+test_cases:
+- expected_values:
+    S80_M3_DIFF_PRESS: 0
+  response: 7E80562D9F30000

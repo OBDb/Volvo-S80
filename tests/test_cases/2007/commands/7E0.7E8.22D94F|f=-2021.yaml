@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22D94F|f=-2021
+test_cases:
+- expected_values:
+    S80_SYSTEM_RELAY: 69
+  response: 7E80462D94F45

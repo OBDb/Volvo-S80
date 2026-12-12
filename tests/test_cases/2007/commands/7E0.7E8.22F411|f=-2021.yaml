@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22F411|f=-2021
+test_cases:
+- expected_values:
+    S80_THROTTLE_ABS_POS: 87.84314
+  response: 7E80462F411E0
